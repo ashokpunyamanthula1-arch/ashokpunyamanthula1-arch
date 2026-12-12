@@ -1,12 +1,4 @@
-## Hi there 👋
-
-<!--
-**ashokpunyamanthula1-arch/ashokpunyamanthula1-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...# 💫 About Me:
+# 💫 About Me:
 ## About Me<br><br>Hello! I'm **Ashok Punyamanthula**, a third-year B.Sc. Computer Science student at Aditya Degree College, Kakinada.<br><br>I have a strong interest in technology, programming, and web development. I have basic knowledge of **C, Java, Python, and DBMS**, along with an interest in exploring new technologies and improving my coding skills.<br><br>I consider myself a hardworking, passionate, and dedicated person with good teamwork skills. I enjoy learning new things, solving problems, and working on innovative projects.<br><br>My career goal is to secure a good job in a reputed **MNC company**, where I can develop my technical skills, gain professional experience, and grow in my career.<br><br>Apart from academics, I enjoy **playing games and listening to music**, which help me relax and stay refreshed.
 
 
@@ -24,10 +16,3 @@ Here are some ideas to get you started:
 [![](https://komarev.com/ghpvc/?username=Ashok_Punyamanthula&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
